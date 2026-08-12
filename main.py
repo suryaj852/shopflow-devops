@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
 app = FastAPI()
-
+password = "admin123"
 orders = {}
 next_order_id = 1001
 
