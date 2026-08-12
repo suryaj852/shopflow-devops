@@ -64,3 +64,16 @@ def get_order(order_id: int):
         )
 
     return orders[order_id]
+
+@app.patch("/orders/{order_id}/cancel")
+def cancel_order(order_id: int):
+
+    if order_id not in orders:
+        raise HTTPException(
+            status_code=404,
+            detail="Order not found"
+        )
+
+    orders[order_id]["status"] = "CANCELLED"
+
+    return orders[order_id]
