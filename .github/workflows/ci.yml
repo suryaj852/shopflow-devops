@@ -33,4 +33,4 @@ jobs:
         run: pip install semgrep
 
       - name: Run Semgrep SAST
-        run: semgrep --config=auto .
+        run: semgrep --config=auto --error main.py
