@@ -15,7 +15,7 @@ class OrderRequest(BaseModel):
 
 
 @app.get("/")
-def home():
+def home(:
     return {
         "message": "Welcome to ShopFlow"
     }
