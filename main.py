@@ -1,10 +1,8 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
-import subprocess
 
 app = FastAPI()
-user_input = "dir"
-subprocess.call(user_input, shell=True)
+
 orders = {}
 next_order_id = 1001
 
