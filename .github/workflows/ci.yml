@@ -28,3 +28,9 @@ jobs:
 
       - name: Validate Python syntax
         run: python -m py_compile main.py
+
+      - name: Install Semgrep
+        run: pip install semgrep
+
+      - name: Run Semgrep SAST
+        run: semgrep --config=auto .
